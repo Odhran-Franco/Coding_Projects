@@ -1,0 +1,46 @@
+{
+  "sun": {
+    "name": "Sun",
+    "mass": 1.989e30,
+    "radius": 6.9634e8,
+    "visual_radius": 2.0e10,
+    "colour": "yellow"
+  },
+  "planets": [
+    {
+      "name": "Mercury",
+      "mass": 3.301e23,
+      "radius": 5.79e10,
+      "visual_radius": 4.0e9,
+      "colour": "grey"
+    },
+    {
+      "name": "Venus",
+      "mass": 4.867e24,
+      "radius": 1.082e11,
+      "visual_radius": 6.0e9,
+      "colour": "orange"
+    },
+    {
+      "name": "Earth",
+      "mass": 5.972e24,
+      "radius": 1.496e11,
+      "visual_radius": 6.0e9,
+      "colour": "blue"
+    },
+    {
+      "name": "Mars",
+      "mass": 6.417e23,
+      "radius": 2.279e11,
+      "visual_radius": 5.0e9,
+      "colour": "red"
+    },
+    {
+      "name": "Jupiter",
+      "mass": 1.898e27,
+      "radius": 7.785e11,
+      "visual_radius": 1.0e10,
+      "colour": "brown"
+    }
+  ]
+}
