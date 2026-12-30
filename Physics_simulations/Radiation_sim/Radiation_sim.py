@@ -1,7 +1,7 @@
 import random
 
 class Rad_sim:
-    """ Defines a class for the rediation simulation """
+    """ Defines a class for the radiation simulation """
     def __init__(self, n, decay_constant, timestep):
         """ Initialises the class with key characteristics """         
         self.decay_constant = decay_constant
@@ -53,7 +53,7 @@ def main():
         if decayed >= half_nuclei:
             break
 
-    print("\nFinal grid:")          # Print resu;ts
+    print("\nFinal grid:")          # Print results
     print(sim)
 
     print(f"Initial undecayed nuclei: {initial_nuclei}")

@@ -59,7 +59,7 @@ class Polynomial:
         return x
     
     def adding_polynomials(self, b): 
-        """Summs 2 polynomials"""
+        """Sums 2 polynomials"""
         if len(self.list_v) > len(b.list_v): # Finds higher order polynomial
             x = self.list_v
             y = b.list_v
@@ -69,7 +69,7 @@ class Polynomial:
             
         answer_l = []        
         
-        for i in range(len(y)): # Summs the variables of each polynomial up to the range of the lower order one
+        for i in range(len(y)): # Sums the variables of each polynomial up to the range of the lower order one
             a = self.list_v[i] + b.list_v[i]
             answer_l.append(a)
         for i in range(len(y), len(x)): # Appends the summed variables with the remaining higher order variables

@@ -37,7 +37,7 @@ def step_forward(x, y, vx, vy, beta, delta_t):
     
     return x_values, y_values
 
-def Checkpoint5_1(v_initial, theta, beta, delta_t):
+def plot_trajectory(v_initial, theta, beta, delta_t):
     """Main function to plot the trajectory."""
     print(f"Trajectory for (v0, theta, beta, delta_t) = ({v_initial}, {theta}, {beta}, {delta_t})")
     # Recording initial conditions
@@ -56,11 +56,11 @@ def Checkpoint5_1(v_initial, theta, beta, delta_t):
     plt.grid()
     plt.show()
 
-# ask for the rest of initioal conditions
+# ask for the rest of initial conditions
 v_initial = float(input("Initial velocity (m/s): "))
 theta = float(input("Launch angle (degrees): "))
 beta = float(input("Normalized drag coefficient: "))
 delta_t = float(input("Time step (s): "))
 
 #run the whole thing
-Checkpoint5_1(v_initial, theta, beta, delta_t)
+plot_trajectory(v_initial, theta, beta, delta_t)

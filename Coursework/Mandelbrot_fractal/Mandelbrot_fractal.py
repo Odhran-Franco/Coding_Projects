@@ -41,7 +41,7 @@ class Mandelbrot:
         plt.show()
 
 def main():
-    mandelbrot = Mandelbrot(-2.025, 0.6, -1.125, 1.125)
+    mandelbrot = Mandelbrot(-1.2, -1.08, .22, 0.3)
     mandelbrot.find_n()  # Calculate n for all points
     mandelbrot.plot()  # Plot Mandelbrot set
 

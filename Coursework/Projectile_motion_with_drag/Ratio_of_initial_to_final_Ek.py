@@ -45,7 +45,7 @@ def kinetic_energy_ratio(v_initial, vx_values, vy_values):
     ratio = k_final / k_initial
     return ratio
 
-def Checkpoint5_2(v_initial, beta, delta_t):
+def plot_energy_ratio(v_initial, beta, delta_t):
     """Main program to compute and plot Kf/Ki ratio vs launch angle."""
     print("K_f/K_i ratios for (v0, beta, delta_t) = ({0}, {1}, {2})".format(v_initial, beta, delta_t))
     # x and y points
@@ -77,4 +77,4 @@ v_initial = float(input("Initial velocity (m/s): "))
 beta = float(input("Normalized drag coefficient: "))
 delta_t = float(input("Time step (s): "))
 
-Checkpoint5_2(v_initial, beta, delta_t)
+plot_energy_ratio(v_initial, beta, delta_t)
