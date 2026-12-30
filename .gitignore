@@ -1,0 +1,7 @@
+# Files Python makes by itself
+__pycache__/
+*.pyc
+
+# Settings for this computer only
+.venv/
+.vscode/
